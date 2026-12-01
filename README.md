@@ -77,6 +77,4 @@ digital_literacy/
 
 Built during the Africa's Talking Hackathon <!-- add year and team members if you worked with others -->.
 
-## Author
 
-Irene Katusiime - [GitHub](https://github.com/Irene-Katusiime)
