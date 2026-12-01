@@ -1,16 +1,27 @@
-# React + Vite
+Digital Buddy
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An educational app that promotes responsible internet use.
 
-Currently, two official plugins are available:
+Digital Buddy was built during the Africa's Talking Hackathon to help people learn how to use the internet safely and responsibly.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The Problem
+<!-- 2-3 sentences in your own words. For example: more people in Uganda are getting online, but many have not been taught how to spot scams, protect their personal information, or behave responsibly online. -->
+The Solution
 
-## React Compiler
+Digital Buddy teaches responsible internet use through [<!-- e.g. short lessons / quizzes / SMS tips / USSD menu -->], so that users can learn at their own pace and apply it right away.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Features
+<!-- Replace with what your app actually does. Examples: -->
+<!-- Lessons on staying safe online -->
+<!-- Quizzes to test understanding -->
+<!-- Tips on spotting scams and fake news -->
+<!-- Access through SMS / USSD / web, if used -->
+Built With Africa's Talking
+<!-- Keep this section only if you used their APIs. Say exactly which one(s) and what for, for example: -->
+SMS API: <!-- what it is used for, e.g. sending daily tips -->
+USSD API: <!-- what it is used for, e.g. menu-based lessons on any phone -->
+Tech Stack
+Frontend: <!-- e.g. React, HTML/CSS/JavaScript -->
+Backend: <!-- e.g. Node.js, Express / Python, Django -->
+Database: <!-- e.g. MongoDB / PostgreSQL -->
+APIs: Africa's Talking <!-- SMS / USSD / Voice -->
